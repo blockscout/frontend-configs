@@ -78,13 +78,6 @@
     "icon": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/astar.svg"
   },
   {
-    "title": "ZetaChain",
-    "url": "https://zetascan.com/",
-    "group": "Mainnets",
-    "icon": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/zetachain.svg",
-    "invertIconInDarkMode": true
-  },
-  {
     "title": "Sepolia",
     "url": "https://eth-sepolia.blockscout.com/",
     "group": "Testnets",
@@ -155,13 +148,6 @@
     "url": "https://shibuya.blockscout.com/",
     "group": "Testnets",
     "icon": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/shibuya.svg",
-    "invertIconInDarkMode": true
-  },
-  {
-    "title": "ZetaChain Testnet",
-    "url": "https://testnet.zetascan.com/",
-    "group": "Testnets",
-    "icon": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/zetachain.svg",
     "invertIconInDarkMode": true
   }
 ]

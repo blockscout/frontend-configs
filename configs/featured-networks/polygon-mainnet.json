@@ -55,13 +55,6 @@
     "icon": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/astar.svg"
   },
   {
-    "title": "ZetaChain testnet",
-    "url": "https://testnet.zetascan.com/",
-    "group": "Testnets",
-    "icon": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/zetachain.svg",
-    "invertIconInDarkMode": true
-  },
-  {
     "title": "LightLink Pegasus",
     "url": "https://pegasus.lightlink.io/",
     "group": "Testnets",
