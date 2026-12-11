@@ -22,14 +22,14 @@
   "button": {
     "primary": {
       "_light": {
-        "value": "rgba(190, 237, 201, 1)"
+        "value": "rgba(4, 120, 87, 1)"
       },
       "_dark": {
         "value": "rgba(190, 237, 201, 1)"
       },
       "text": {
         "_light": {
-          "value": "rgba(7, 5, 44, 0.92)"
+          "value": "rgba(255, 255, 255, 1)"
         },
         "_dark": {
           "value": "rgba(7, 5, 44, 0.92)"
