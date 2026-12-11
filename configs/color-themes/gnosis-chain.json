@@ -1,0 +1,97 @@
+{
+  "hover": {
+    "_light": {
+      "value": "rgba(63, 42, 205, 1)"
+    },
+    "_dark": {
+      "value": "rgba(153, 148, 237, 1)"
+    }
+  },
+  "selected": {
+    "option": {
+      "bg": {
+        "_light": {
+          "value": "rgba(108, 184, 126, 1)"
+        },
+        "_dark": {
+          "value": "rgba(108, 184, 126, 1)"
+        }
+      }
+    }
+  },
+  "button": {
+    "primary": {
+      "_light": {
+        "value": "rgba(4, 120, 87, 1)"
+      },
+      "_dark": {
+        "value": "rgba(190, 237, 201, 1)"
+      },
+      "text": {
+        "_light": {
+          "value": "rgba(255, 255, 255, 1)"
+        },
+        "_dark": {
+          "value": "rgba(7, 5, 44, 0.92)"
+        }
+      }
+    }
+  },
+  "link": {
+    "primary": {
+      "_light": {
+        "value": "rgba(4, 120, 87, 1)"
+      },
+      "_dark": {
+        "value": "rgba(140, 232, 171, 1)"
+      }
+    }
+  },
+  "graph": {
+    "line": {
+      "_light": {
+        "value": "rgba(108, 184, 126, 1)"
+      },
+      "_dark": {
+        "value": "rgba(108, 184, 126, 1)"
+      }
+    },
+    "gradient": {
+      "start": {
+        "_light": {
+          "value": "rgba(108, 184, 126, 0.3)"
+        },
+        "_dark": {
+          "value": "rgba(108, 184, 126, 0.3)"
+        }
+      },
+      "stop": {
+        "_light": {
+          "value": "rgba(108, 184, 126, 0)"
+        },
+        "_dark": {
+          "value": "rgba(108, 184, 126, 0)"
+        }
+      }
+    }
+  },
+  "topbar": {
+    "bg": {
+      "_light": {
+        "value": "rgba(247, 250, 252, 1)"
+      }
+    }
+  },
+  "navigation": {
+    "bg": {
+      "selected": {
+        "_light": {
+          "value": "rgba(16, 17, 18, 0.06)"
+        },
+        "_dark": {
+          "value": "rgba(255, 255, 255, 0.06)"
+        }
+      }
+    }
+  }
+}
