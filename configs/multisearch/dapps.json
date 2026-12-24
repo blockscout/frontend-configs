@@ -87,14 +87,6 @@
 		"image1x": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/multisearch/dappsIcons/Multisender@1x.png",
 		"image2x": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/multisearch/dappsIcons/Multisender@2x.png"
 	},
-	{
-		"chainName": "zkSync",
-		"chainId": "324",
-		"url": "https://zksync.blockscout.com/apps/zerion?utm_source=multichain-landing&utm_medium=dappscout-feature",
-		"name": "Zerion",
-		"image1x": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/multisearch/dappsIcons/Zerion@1x.png",
-		"image2x": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/multisearch/dappsIcons/Zerion@2x.png"
-	},
   {
 		"chainName": "Scroll",
 		"chainId": "534352",
